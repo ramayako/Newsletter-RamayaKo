@@ -1,0 +1,77 @@
+{
+  "fecha": "2026-12-03",
+  "fecha_texto": "Thursday, December 3, 2026",
+  "actualizado": "Dec 3, 2026",
+  "portada": {
+    "titular": "Ontario wants AI data centres to pay their own power costs",
+    "resumen": "On November 30, Ontario released a framework proposing a separate electricity rate for data centres using more than one megawatt. The proposed charges would cover the additional power and grid infrastructure these facilities require. Final rates still need regulatory approval.",
+    "para_ti": "The plan aims to attract AI investment without shifting its electricity costs onto households and other businesses.",
+    "fuente": "Government of Ontario",
+    "url": "https://www.ontario.ca/page/ontarios-data-centre-playbook"
+  },
+  "secciones": [
+    {
+      "id": "canada",
+      "nombre": "Canada",
+      "items": [
+        {
+          "titular": "Ottawa reports suspected AI-assisted cyberattack",
+          "resumen": "On November 30, the federal government disclosed unauthorized activity in its networks involving suspected use of AI tools. Officials warned that some online services might temporarily go offline for security updates.",
+          "para_ti": "AI can accelerate attacks on existing software weaknesses, making timely security updates increasingly important.",
+          "fuente": "Associated Press",
+          "url": "https://apnews.com/article/6414f4539cba0da4da2fa724f6e36a37"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "The World",
+      "items": [
+        {
+          "titular": "Europe backs industrial AI cooperation",
+          "resumen": "On December 2, Reuters reported that European industrial leaders meeting in Paris backed joint projects including chip design and computing infrastructure. Financing details were not announced.",
+          "para_ti": "Shared infrastructure could help European manufacturers compete in AI, but proposals still need investment and execution.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robotics",
+      "items": [
+        {
+          "titular": "Delivery robots get a new navigation model",
+          "resumen": "On December 2, Serve Robotics introduced an AI model intended to improve sidewalk delivery navigation and reduce the need for human supervision.",
+          "para_ti": "Fewer interventions could lower operating costs, although real-world safety and reliability remain important tests.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Jobs",
+      "items": [
+        {
+          "titular": "Ontario sets a target of 115,000 AI-related jobs",
+          "resumen": "Ontario's November 30 industrial strategy sets a goal of creating 115,000 AI-related jobs by 2031, alongside wider business adoption of AI. This is a policy target, not a count of jobs already created.",
+          "para_ti": "Workers may benefit from training and new opportunities, but actual hiring will depend on investment and adoption.",
+          "fuente": "Government of Ontario",
+          "url": "https://www.ontario.ca/page/ontarios-ai-industrial-strategy"
+        },
+        {
+          "titular": "Virtual reality could train construction robot operators",
+          "resumen": "On December 2, University of Southern California researchers described work testing virtual reality as a way to prepare workers to operate remotely controlled construction equipment.",
+          "para_ti": "Automation may change the skills needed on construction sites rather than simply eliminate jobs. The training approach is still being evaluated.",
+          "fuente": "USC Viterbi School of Engineering",
+          "url": "https://viterbischool.usc.edu/news/2026/12/virtual-reality-training-for-the-robotic-construction-site/"
+        }
+      ]
+    }
+  ],
+  "palabra": {
+    "termino": "Teleoperation",
+    "definicion": "Controlling a machine or robot from a distance, often using cameras, sensors and a remote control interface."
+  }
+}
