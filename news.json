@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-11-28",
-  "fecha_texto": "Saturday, November 28, 2026",
-  "actualizado": "Nov 28, 2026",
+  "fecha": "2026-12-03",
+  "fecha_texto": "Thursday, December 3, 2026",
+  "actualizado": "Dec 3, 2026",
   "portada": {
-    "titular": "Canada expands AI computing fund to $1 billion",
-    "resumen": "On November 26, Ottawa announced a $700 million expansion of its AI Compute Access Fund. Eligible small and medium-sized businesses can receive support covering up to 80% of eligible computing costs when using a sovereign Canadian provider, compared with up to 50% for other eligible cloud services.",
-    "para_ti": "Lower computing costs could help Canadian firms develop AI products without relying entirely on foreign infrastructure.",
-    "fuente": "BetaKit",
-    "url": "https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/"
+    "titular": "Ontario wants AI data centres to pay their own power costs",
+    "resumen": "On November 30, Ontario released a framework proposing a separate electricity rate for data centres using more than one megawatt. The proposed charges would cover the additional power and grid infrastructure these facilities require. Final rates still need regulatory approval.",
+    "para_ti": "The plan aims to attract AI investment without shifting its electricity costs onto households and other businesses.",
+    "fuente": "Government of Ontario",
+    "url": "https://www.ontario.ca/page/ontarios-data-centre-playbook"
   },
   "secciones": [
     {
@@ -15,11 +15,11 @@
       "nombre": "Canada",
       "items": [
         {
-          "titular": "Federal funding reaches 45 more Canadian companies",
-          "resumen": "Innovation, Science and Economic Development Canada announced more than $52 million for 45 recipients on November 26 under the AI Compute Access Fund.",
-          "para_ti": "The awards help smaller firms access computing resources; they do not guarantee commercial success or new jobs.",
-          "fuente": "Government of Canada",
-          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html"
+          "titular": "Ottawa reports suspected AI-assisted cyberattack",
+          "resumen": "On November 30, the federal government disclosed unauthorized activity in its networks involving suspected use of AI tools. Officials warned that some online services might temporarily go offline for security updates.",
+          "para_ti": "AI can accelerate attacks on existing software weaknesses, making timely security updates increasingly important.",
+          "fuente": "Associated Press",
+          "url": "https://apnews.com/article/6414f4539cba0da4da2fa724f6e36a37"
         }
       ]
     },
@@ -28,11 +28,11 @@
       "nombre": "The World",
       "items": [
         {
-          "titular": "AI chip demand lifts Taiwan's growth forecast",
-          "resumen": "Reuters reported on November 27 that Taiwan's government raised its 2026 economic growth forecast from 11.05% to 13.28%, citing strong AI demand. Trade restrictions remain a risk.",
-          "para_ti": "Demand for AI hardware is affecting entire economies, although forecasts are not final results.",
+          "titular": "Europe backs industrial AI cooperation",
+          "resumen": "On December 2, Reuters reported that European industrial leaders meeting in Paris backed joint projects including chip design and computing infrastructure. Financing details were not announced.",
+          "para_ti": "Shared infrastructure could help European manufacturers compete in AI, but proposals still need investment and execution.",
           "fuente": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/"
+          "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/"
         }
       ]
     },
@@ -41,11 +41,11 @@
       "nombre": "Robotics",
       "items": [
         {
-          "titular": "XPENG outlines next steps for physical AI",
-          "resumen": "At the Guangzhou Auto Show on November 27, XPENG outlined its 2027 expansion plans for AI-powered vehicles, humanoid robots and autonomous mobility.",
-          "para_ti": "The announcement shows how vehicle and robotics development are converging. A company roadmap is not proof of reliable deployment.",
-          "fuente": "XPENG via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html"
+          "titular": "Delivery robots get a new navigation model",
+          "resumen": "On December 2, Serve Robotics introduced an AI model intended to improve sidewalk delivery navigation and reduce the need for human supervision.",
+          "para_ti": "Fewer interventions could lower operating costs, although real-world safety and reliability remain important tests.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/"
         }
       ]
     },
@@ -54,17 +54,24 @@
       "nombre": "Jobs",
       "items": [
         {
-          "titular": "SAP reportedly weighs major workforce reductions",
-          "resumen": "Reuters reported on November 27 that SAP is considering substantial job reductions as AI changes the software industry. The restructuring is under consideration, not a confirmed final decision.",
-          "para_ti": "Even skilled software workers may face changing responsibilities as employers adopt AI. Proposed cuts should not be counted as actual job losses.",
-          "fuente": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/"
+          "titular": "Ontario sets a target of 115,000 AI-related jobs",
+          "resumen": "Ontario's November 30 industrial strategy sets a goal of creating 115,000 AI-related jobs by 2031, alongside wider business adoption of AI. This is a policy target, not a count of jobs already created.",
+          "para_ti": "Workers may benefit from training and new opportunities, but actual hiring will depend on investment and adoption.",
+          "fuente": "Government of Ontario",
+          "url": "https://www.ontario.ca/page/ontarios-ai-industrial-strategy"
+        },
+        {
+          "titular": "Virtual reality could train construction robot operators",
+          "resumen": "On December 2, University of Southern California researchers described work testing virtual reality as a way to prepare workers to operate remotely controlled construction equipment.",
+          "para_ti": "Automation may change the skills needed on construction sites rather than simply eliminate jobs. The training approach is still being evaluated.",
+          "fuente": "USC Viterbi School of Engineering",
+          "url": "https://viterbischool.usc.edu/news/2026/12/virtual-reality-training-for-the-robotic-construction-site/"
         }
       ]
     }
   ],
   "palabra": {
-    "termino": "Sovereign compute",
-    "definicion": "Computing infrastructure under domestic ownership or control, intended to give a country greater control over access, operations and data governance."
+    "termino": "Teleoperation",
+    "definicion": "Controlling a machine or robot from a distance, often using cameras, sensors and a remote control interface."
   }
 }
