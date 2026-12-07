@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-07",
+  "fecha_texto": "Monday, December 7, 2026",
+  "actualizado": "Dec 7, 2026",
+  "portada": {
+    "titular": "Canada puts $2 million into AI cyber defence",
+    "resumen": "On December 3, AI Minister Evan Solomon announced funding for the Canadian AI Safety Institute to study cybersecurity defences. He also urged international cooperation on AI safety; a global board has not yet been established.",
+    "para_ti": "Better tools for detecting AI-assisted attacks could help protect public services and businesses.",
+    "fuente": "The Canadian Press / Brandon Sun",
+    "url": "https://www.brandonsun.com/national/2026/12/03/ai-minister-says-need-for-global-tech-stability-board-is-urgent"
+  },
+  "secciones": [
+    {
+      "id": "canada",
+      "nombre": "Canada",
+      "items": [
+        {
+          "titular": "Manitoba property professionals seek input on AI rules",
+          "resumen": "On December 4, Global News reported concerns from real estate professionals about proposed restrictions on AI-generated advertising images. The province says it wants to prevent misleading listings.",
+          "para_ti": "Rules will need to distinguish deceptive images from ordinary editing tools used in property marketing.",
+          "fuente": "Global News",
+          "url": "https://globalnews.ca/news/12179923/manitoba-real-estate-workers-hopes-for-consultation-as-government-crafts-ai-ban/"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "The World",
+      "items": [
+        {
+          "titular": "Technology companies urge stronger encryption",
+          "resumen": "On December 4, Al Jazeera reported that major technology companies backed faster adoption of post-quantum cryptography following US government warnings about AI-related security discoveries. Officials did not describe an immediate widespread threat.",
+          "para_ti": "Organisations should plan security upgrades rather than assume that existing encryption will remain adequate indefinitely.",
+          "fuente": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robotics",
+      "items": [
+        {
+          "titular": "Chinese AI labs expand into robot software",
+          "resumen": "The Financial Times reported on December 4 that DeepSeek and Moonshot are recruiting researchers to develop AI for machines that interact with physical surroundings. The hiring does not establish that new robots are commercially ready.",
+          "para_ti": "Software that works across different robots could accelerate automation beyond individual hardware brands.",
+          "fuente": "Financial Times",
+          "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Jobs",
+      "items": [
+        {
+          "titular": "Young workers worry about losing routine tasks",
+          "resumen": "On December 4, CEO Magazine Poland reported findings from an SD Worx study: roughly 32% of European workers under 25 worry AI could make their tasks unnecessary. The underlying report was published in November; the concern is not a measured job-loss rate.",
+          "para_ti": "Employers may need to replace routine learning assignments with mentoring and practical training.",
+          "fuente": "CEO Magazine Poland / SD Worx",
+          "url": "https://ceo.com.pl/en/ai-young-workers-career-development-hr-trends-2027/"
+        }
+      ]
+    }
+  ],
+  "palabra": {
+    "termino": "Post-quantum cryptography",
+    "definicion": "Methods of protecting digital information designed to resist attacks by both conventional and future quantum computers."
+  }
+}
