@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-07",
-  "fecha_texto": "Monday, December 7, 2026",
-  "actualizado": "Dec 7, 2026",
+  "fecha": "2026-12-10",
+  "fecha_texto": "Thursday, December 10, 2026",
+  "actualizado": "Dec 10, 2026",
   "portada": {
-    "titular": "Canada puts $2 million into AI cyber defence",
-    "resumen": "On December 3, AI Minister Evan Solomon announced funding for the Canadian AI Safety Institute to study cybersecurity defences. He also urged international cooperation on AI safety; a global board has not yet been established.",
-    "para_ti": "Better tools for detecting AI-assisted attacks could help protect public services and businesses.",
-    "fuente": "The Canadian Press / Brandon Sun",
-    "url": "https://www.brandonsun.com/national/2026/12/03/ai-minister-says-need-for-global-tech-stability-board-is-urgent"
+    "titular": "Canada plans up to $1.6 billion in Cohere investment",
+    "resumen": "On December 9, Prime Minister Mark Carney told Parliament that the federal government intends to invest up to $1.6 billion in Canadian AI developer Cohere. The announcement describes an intention, not a completed investment.",
+    "para_ti": "Domestic AI capabilities could give Canadian organisations more options for handling sensitive information.",
+    "fuente": "Prime Minister of Canada",
+    "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
   },
   "secciones": [
     {
@@ -15,11 +15,11 @@
       "nombre": "Canada",
       "items": [
         {
-          "titular": "Manitoba property professionals seek input on AI rules",
-          "resumen": "On December 4, Global News reported concerns from real estate professionals about proposed restrictions on AI-generated advertising images. The province says it wants to prevent misleading listings.",
-          "para_ti": "Rules will need to distinguish deceptive images from ordinary editing tools used in property marketing.",
-          "fuente": "Global News",
-          "url": "https://globalnews.ca/news/12179923/manitoba-real-estate-workers-hopes-for-consultation-as-government-crafts-ai-ban/"
+          "titular": "Canada outlines plans for independent AI safety testing",
+          "resumen": "In his December 9 address, Carney said Canada is working with international partners on safety standards, early warnings and independent testing before advanced AI models are released. These are policy objectives, not newly enacted rules.",
+          "para_ti": "Independent testing could help identify risks before AI tools reach businesses and the public.",
+          "fuente": "Prime Minister of Canada",
+          "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
         }
       ]
     },
@@ -28,11 +28,11 @@
       "nombre": "The World",
       "items": [
         {
-          "titular": "Technology companies urge stronger encryption",
-          "resumen": "On December 4, Al Jazeera reported that major technology companies backed faster adoption of post-quantum cryptography following US government warnings about AI-related security discoveries. Officials did not describe an immediate widespread threat.",
-          "para_ti": "Organisations should plan security upgrades rather than assume that existing encryption will remain adequate indefinitely.",
-          "fuente": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+          "titular": "US prosecutors expand AI chip export case",
+          "resumen": "On December 8, the US Justice Department announced an expanded indictment alleging that three defendants conspired to divert servers containing Nvidia technology to China in violation of export restrictions. The charges are allegations, not convictions.",
+          "para_ti": "The case highlights the importance of tracking the destination of advanced computing equipment.",
+          "fuente": "US Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
         }
       ]
     },
@@ -41,11 +41,11 @@
       "nombre": "Robotics",
       "items": [
         {
-          "titular": "Chinese AI labs expand into robot software",
-          "resumen": "The Financial Times reported on December 4 that DeepSeek and Moonshot are recruiting researchers to develop AI for machines that interact with physical surroundings. The hiring does not establish that new robots are commercially ready.",
-          "para_ti": "Software that works across different robots could accelerate automation beyond individual hardware brands.",
-          "fuente": "Financial Times",
-          "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de"
+          "titular": "Rivian reveals plans for a driverless rideshare vehicle",
+          "resumen": "On December 9, Rivian introduced its planned D2 vehicle for Uber and announced a phased early-access rollout of point-to-point driving assistance starting next week. The assistance system requires supervision; the driverless vehicle is a future product.",
+          "para_ti": "Automated transport is advancing, but supervised driving and fully driverless operation remain different capabilities.",
+          "fuente": "Rivian",
+          "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "nombre": "Jobs",
       "items": [
         {
-          "titular": "Young workers worry about losing routine tasks",
-          "resumen": "On December 4, CEO Magazine Poland reported findings from an SD Worx study: roughly 32% of European workers under 25 worry AI could make their tasks unnecessary. The underlying report was published in November; the concern is not a measured job-loss rate.",
-          "para_ti": "Employers may need to replace routine learning assignments with mentoring and practical training.",
-          "fuente": "CEO Magazine Poland / SD Worx",
-          "url": "https://ceo.com.pl/en/ai-young-workers-career-development-hr-trends-2027/"
+          "titular": "Warehouse automation creates new technical career paths",
+          "resumen": "Business Insider reported on December 9 that Amazon workers are moving into robotics maintenance through paid apprenticeships. More than 3,000 people have completed the training, but it remains unclear whether new technical roles will offset reductions in routine work.",
+          "para_ti": "Technical training can help workers adapt, although access to new jobs and the overall employment balance remain uncertain.",
+          "fuente": "Business Insider",
+          "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11"
         }
       ]
     }
   ],
   "palabra": {
-    "termino": "Post-quantum cryptography",
-    "definicion": "Methods of protecting digital information designed to resist attacks by both conventional and future quantum computers."
+    "termino": "Human-in-the-loop",
+    "definicion": "An AI system design in which people supervise, review or intervene in automated decisions or actions."
   }
 }
