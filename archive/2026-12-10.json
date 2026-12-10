@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-10",
+  "fecha_texto": "Thursday, December 10, 2026",
+  "actualizado": "Dec 10, 2026",
+  "portada": {
+    "titular": "Canada plans up to $1.6 billion in Cohere investment",
+    "resumen": "On December 9, Prime Minister Mark Carney told Parliament that the federal government intends to invest up to $1.6 billion in Canadian AI developer Cohere. The announcement describes an intention, not a completed investment.",
+    "para_ti": "Domestic AI capabilities could give Canadian organisations more options for handling sensitive information.",
+    "fuente": "Prime Minister of Canada",
+    "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
+  },
+  "secciones": [
+    {
+      "id": "canada",
+      "nombre": "Canada",
+      "items": [
+        {
+          "titular": "Canada outlines plans for independent AI safety testing",
+          "resumen": "In his December 9 address, Carney said Canada is working with international partners on safety standards, early warnings and independent testing before advanced AI models are released. These are policy objectives, not newly enacted rules.",
+          "para_ti": "Independent testing could help identify risks before AI tools reach businesses and the public.",
+          "fuente": "Prime Minister of Canada",
+          "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "The World",
+      "items": [
+        {
+          "titular": "US prosecutors expand AI chip export case",
+          "resumen": "On December 8, the US Justice Department announced an expanded indictment alleging that three defendants conspired to divert servers containing Nvidia technology to China in violation of export restrictions. The charges are allegations, not convictions.",
+          "para_ti": "The case highlights the importance of tracking the destination of advanced computing equipment.",
+          "fuente": "US Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robotics",
+      "items": [
+        {
+          "titular": "Rivian reveals plans for a driverless rideshare vehicle",
+          "resumen": "On December 9, Rivian introduced its planned D2 vehicle for Uber and announced a phased early-access rollout of point-to-point driving assistance starting next week. The assistance system requires supervision; the driverless vehicle is a future product.",
+          "para_ti": "Automated transport is advancing, but supervised driving and fully driverless operation remain different capabilities.",
+          "fuente": "Rivian",
+          "url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Jobs",
+      "items": [
+        {
+          "titular": "Warehouse automation creates new technical career paths",
+          "resumen": "Business Insider reported on December 9 that Amazon workers are moving into robotics maintenance through paid apprenticeships. More than 3,000 people have completed the training, but it remains unclear whether new technical roles will offset reductions in routine work.",
+          "para_ti": "Technical training can help workers adapt, although access to new jobs and the overall employment balance remain uncertain.",
+          "fuente": "Business Insider",
+          "url": "https://www.businessinsider.com/amazon-warehouse-robots-new-jobs-worker-training-2026-11"
+        }
+      ]
+    }
+  ],
+  "palabra": {
+    "termino": "Human-in-the-loop",
+    "definicion": "An AI system design in which people supervise, review or intervene in automated decisions or actions."
+  }
+}
