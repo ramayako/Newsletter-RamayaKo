@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-12",
+  "fecha_texto": "Saturday, December 12, 2026",
+  "actualizado": "Dec 12, 2026",
+  "portada": {
+    "titular": "AI maps more than 150 million potential cellular signals",
+    "resumen": "On December 10, Google DeepMind and EMBL-EBI released more than 150 million predictions of kinase signalling across humans and five other species. AlphaFold Kinome predicts how enzymes modify proteins involved in cellular communication. These are computational predictions, not experimentally confirmed interactions.",
+    "para_ti": "Researchers could use the predictions to prioritise experiments and investigate diseases such as cancer.",
+    "fuente": "Google DeepMind",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  "secciones": [
+    {
+      "id": "canada",
+      "nombre": "Canada",
+      "items": [
+        {
+          "titular": "Canadian and Indian students prototype health-care AI",
+          "resumen": "A two-day competition in Toronto concluded on December 11, bringing students from Canada and India together to develop AI prototypes for shared health-care challenges. The University of Waterloo led the event with academic, industry and government partners.",
+          "para_ti": "The event builds practical AI skills and international collaboration, but prototypes still need clinical validation before use in patient care.",
+          "fuente": "Government of Canada",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "The World",
+      "items": [
+        {
+          "titular": "AI adoption spreads unevenly across countries",
+          "resumen": "An OECD working paper released December 11 draws on a survey across 62 countries. It reports that 60–75% of adults in most OECD countries use generative AI, while Reuters reports that uptake is lower in poorer economies.",
+          "para_ti": "Unequal access and skills could widen productivity gaps between countries. Using AI occasionally is not the same as integrating it into daily work.",
+          "fuente": "OECD",
+          "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robotics",
+      "items": [
+        {
+          "titular": "Black Forest Labs buys Swiss robotics developer Mimic",
+          "resumen": "On December 10, the German image-generation AI developer announced its acquisition of Mimic, a Zurich robotics company. The combined division plans to develop complete robotic systems for manufacturers and supply models to other robot developers.",
+          "para_ti": "Combining visual AI with robot hardware could make factory automation more adaptable, although reliable performance at scale remains a challenge.",
+          "fuente": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Jobs",
+      "items": [
+        {
+          "titular": "Early AI use shows productivity gains, but workplace adoption remains limited",
+          "resumen": "Reuters reported on December 11 that the OECD's new survey points to early productivity benefits from AI despite limited adoption at work. The findings do not establish how many jobs will ultimately be created or lost.",
+          "para_ti": "Employers should measure actual task improvements and invest in training rather than assume that AI adoption automatically means fewer workers.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/"
+        }
+      ]
+    }
+  ],
+  "palabra": {
+    "termino": "Kinase",
+    "definicion": "An enzyme that transfers a phosphate group to another molecule, often changing how a protein behaves. AI can help predict which proteins a kinase may modify."
+  }
+}
