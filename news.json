@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-12",
-  "fecha_texto": "Saturday, December 12, 2026",
-  "actualizado": "Dec 12, 2026",
+  "fecha": "2026-12-14",
+  "fecha_texto": "Monday, December 14, 2026",
+  "actualizado": "Dec 14, 2026",
   "portada": {
-    "titular": "AI maps more than 150 million potential cellular signals",
-    "resumen": "On December 10, Google DeepMind and EMBL-EBI released more than 150 million predictions of kinase signalling across humans and five other species. AlphaFold Kinome predicts how enzymes modify proteins involved in cellular communication. These are computational predictions, not experimentally confirmed interactions.",
-    "para_ti": "Researchers could use the predictions to prioritise experiments and investigate diseases such as cancer.",
-    "fuente": "Google DeepMind",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    "titular": "Ontario launches a lab to evaluate AI in health care",
+    "resumen": "The Canadian Press reported on December 14 that the Canadian Medical Association and Women's College Hospital are launching a five-year evaluation lab with $10 million from the CMA Foundation. It will assess digital health and AI tools in Ontario before expanding to British Columbia and Quebec.",
+    "para_ti": "Independent evaluation can help physicians choose useful tools and identify limitations before relying on them in patient care.",
+    "fuente": "The Canadian Press",
+    "url": "https://kitchener.citynews.ca/2026/12/14/new-ontario-health-lab-to-assess-ai-tools-in-healthcare-launches/"
   },
   "secciones": [
     {
@@ -15,11 +15,11 @@
       "nombre": "Canada",
       "items": [
         {
-          "titular": "Canadian and Indian students prototype health-care AI",
-          "resumen": "A two-day competition in Toronto concluded on December 11, bringing students from Canada and India together to develop AI prototypes for shared health-care challenges. The University of Waterloo led the event with academic, industry and government partners.",
-          "para_ti": "The event builds practical AI skills and international collaboration, but prototypes still need clinical validation before use in patient care.",
+          "titular": "Canada prepares a public AI literacy course",
+          "resumen": "A federal advisory dated December 13 says AI Minister Evan Solomon is scheduled to announce AI for All: Essentials for Canadians in Toronto at 10:30 a.m. Eastern on December 14. The announcement is still pending at publication time.",
+          "para_ti": "Basic AI literacy can help people evaluate automated answers and make informed choices about using these tools.",
           "fuente": "Government of Canada",
-          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-and-india-bring-together-students-to-build-ai-prototypes-in-health-care.html"
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html"
         }
       ]
     },
@@ -28,11 +28,11 @@
       "nombre": "The World",
       "items": [
         {
-          "titular": "AI adoption spreads unevenly across countries",
-          "resumen": "An OECD working paper released December 11 draws on a survey across 62 countries. It reports that 60–75% of adults in most OECD countries use generative AI, while Reuters reports that uptake is lower in poorer economies.",
-          "para_ti": "Unequal access and skills could widen productivity gaps between countries. Using AI occasionally is not the same as integrating it into daily work.",
-          "fuente": "OECD",
-          "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
+          "titular": "Australia calls for stronger human oversight of AI",
+          "resumen": "At the G20 summit on December 13, Australia's prime minister sought cooperation from major AI developers following domestic cyberattacks. OpenAI said it had found no evidence connecting its models to the recent attacks.",
+          "para_ti": "Governments need effective cybersecurity cooperation and evidence-based investigations, rather than assuming AI caused every incident.",
+          "fuente": "Al Jazeera / Reuters",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
         }
       ]
     },
@@ -41,11 +41,11 @@
       "nombre": "Robotics",
       "items": [
         {
-          "titular": "Black Forest Labs buys Swiss robotics developer Mimic",
-          "resumen": "On December 10, the German image-generation AI developer announced its acquisition of Mimic, a Zurich robotics company. The combined division plans to develop complete robotic systems for manufacturers and supply models to other robot developers.",
-          "para_ti": "Combining visual AI with robot hardware could make factory automation more adaptable, although reliable performance at scale remains a challenge.",
-          "fuente": "Black Forest Labs",
-          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+          "titular": "Robots face an outdoor endurance challenge in Hong Kong",
+          "resumen": "On December 12–13, the ATEC2026 competition challenged 20 teams to navigate a one-kilometre mountain course and perform tasks such as collecting litter without remote control, according to Jumpstart.",
+          "para_ti": "Outdoor testing exposes problems with balance, perception and manipulation that may not appear on controlled factory floors. A competition is not proof of commercial readiness.",
+          "fuente": "Jumpstart",
+          "url": "https://www.jumpstartmag.com/ant-group-backs-hong-kongs-ai-ambitions-as-atec2026-takes-robotics-into-the-wild/"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "nombre": "Jobs",
       "items": [
         {
-          "titular": "Early AI use shows productivity gains, but workplace adoption remains limited",
-          "resumen": "Reuters reported on December 11 that the OECD's new survey points to early productivity benefits from AI despite limited adoption at work. The findings do not establish how many jobs will ultimately be created or lost.",
-          "para_ti": "Employers should measure actual task improvements and invest in training rather than assume that AI adoption automatically means fewer workers.",
-          "fuente": "Reuters",
-          "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/"
+          "titular": "Goldman Sachs considers reducing junior recruitment",
+          "resumen": "Weekend coverage on December 13 revisited Bloomberg's December 11 report that Goldman Sachs is weighing a reduction of at least 10% in junior investment banking recruitment as AI improves productivity. No final decision has been announced.",
+          "para_ti": "Fewer entry-level openings could change how graduates enter finance. This is a hiring proposal, not a confirmed layoff programme.",
+          "fuente": "24/7 Wall St. / Bloomberg",
+          "url": "https://247wallst.com/investing/2026/12/13/goldman-sachs-may-hire-10-fewer-junior-bankers-its-president-says-ai-agents-will-be-our-robots/"
         }
       ]
     }
   ],
   "palabra": {
-    "termino": "Kinase",
-    "definicion": "An enzyme that transfers a phosphate group to another molecule, often changing how a protein behaves. AI can help predict which proteins a kinase may modify."
+    "termino": "AI literacy",
+    "definicion": "The practical ability to understand, use and critically evaluate AI tools, including recognising their limitations, checking their outputs and protecting sensitive information."
   }
 }
