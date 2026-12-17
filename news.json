@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-12-14",
-  "fecha_texto": "Monday, December 14, 2026",
-  "actualizado": "Dec 14, 2026",
+  "fecha": "2026-12-17",
+  "fecha_texto": "Thursday, December 17, 2026",
+  "actualizado": "Dec 17, 2026",
   "portada": {
-    "titular": "Ontario launches a lab to evaluate AI in health care",
-    "resumen": "The Canadian Press reported on December 14 that the Canadian Medical Association and Women's College Hospital are launching a five-year evaluation lab with $10 million from the CMA Foundation. It will assess digital health and AI tools in Ontario before expanding to British Columbia and Quebec.",
-    "para_ti": "Independent evaluation can help physicians choose useful tools and identify limitations before relying on them in patient care.",
-    "fuente": "The Canadian Press",
-    "url": "https://kitchener.citynews.ca/2026/12/14/new-ontario-health-lab-to-assess-ai-tools-in-healthcare-launches/"
+    "titular": "Bank of Canada warns AI could reshape financial stability",
+    "resumen": "On December 15, Bank of Canada Governor Tiff Macklem described AI as a major economic force. He said rising investment in AI infrastructure is becoming more closely connected to the financial system, while AI-related trading is contributing to market volatility.",
+    "para_ti": "AI could improve Canadian productivity, but financial risks and uneven benefits deserve attention as investment grows.",
+    "fuente": "Bank of Canada",
+    "url": "https://www.bankofcanada.ca/wp-content/uploads/2026/12/remarks-121526.pdf"
   },
   "secciones": [
     {
@@ -15,11 +15,11 @@
       "nombre": "Canada",
       "items": [
         {
-          "titular": "Canada prepares a public AI literacy course",
-          "resumen": "A federal advisory dated December 13 says AI Minister Evan Solomon is scheduled to announce AI for All: Essentials for Canadians in Toronto at 10:30 a.m. Eastern on December 14. The announcement is still pending at publication time.",
-          "para_ti": "Basic AI literacy can help people evaluate automated answers and make informed choices about using these tools.",
+          "titular": "Canada confirms free bilingual AI course is available",
+          "resumen": "A December 16 federal release confirmed that AI for All: Essentials for Canadians, announced on December 14, is available online in English and French. Developed by the Alberta Machine Intelligence Institute, it contains six chapters on everyday AI use and its limitations.",
+          "para_ti": "This is a confirmed launch following our previous edition's announcement preview. Canadians can build practical skills without paying for the course.",
           "fuente": "Government of Canada",
-          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html"
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-launch-of-free-ai-literacy-course-for-canadians.html"
         }
       ]
     },
@@ -28,11 +28,11 @@
       "nombre": "The World",
       "items": [
         {
-          "titular": "Australia calls for stronger human oversight of AI",
-          "resumen": "At the G20 summit on December 13, Australia's prime minister sought cooperation from major AI developers following domestic cyberattacks. OpenAI said it had found no evidence connecting its models to the recent attacks.",
-          "para_ti": "Governments need effective cybersecurity cooperation and evidence-based investigations, rather than assuming AI caused every incident.",
-          "fuente": "Al Jazeera / Reuters",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"
+          "titular": "US and China remain apart on AI safeguards",
+          "resumen": "In a December 16 Reuters interview, US President Donald Trump said he would consider AI safeguards if China agreed to adopt them as well. The remarks followed disagreements over international oversight at the G20 summit.",
+          "para_ti": "Cooperation between major AI powers could help manage cross-border risks, but these remarks do not establish a binding agreement.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/"
         }
       ]
     },
@@ -41,11 +41,11 @@
       "nombre": "Robotics",
       "items": [
         {
-          "titular": "Robots face an outdoor endurance challenge in Hong Kong",
-          "resumen": "On December 12–13, the ATEC2026 competition challenged 20 teams to navigate a one-kilometre mountain course and perform tasks such as collecting litter without remote control, according to Jumpstart.",
-          "para_ti": "Outdoor testing exposes problems with balance, perception and manipulation that may not appear on controlled factory floors. A competition is not proof of commercial readiness.",
-          "fuente": "Jumpstart",
-          "url": "https://www.jumpstartmag.com/ant-group-backs-hong-kongs-ai-ambitions-as-atec2026-takes-robotics-into-the-wild/"
+          "titular": "Physical Intelligence introduces a robot model for more complex tasks",
+          "resumen": "On December 16, Physical Intelligence introduced Pi 1, a model combining language, visual information and robot actions. Its demonstrations include household chores and electrical assembly. The company reports a roughly tenfold increase in its task-horizon benchmark compared with its previous best model.",
+          "para_ti": "Robots may become more useful for multi-step work, but company benchmarks and demonstrations do not establish dependable performance in everyday workplaces.",
+          "fuente": "Physical Intelligence",
+          "url": "https://www.pi.website/blog/pi1"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "nombre": "Jobs",
       "items": [
         {
-          "titular": "Goldman Sachs considers reducing junior recruitment",
-          "resumen": "Weekend coverage on December 13 revisited Bloomberg's December 11 report that Goldman Sachs is weighing a reduction of at least 10% in junior investment banking recruitment as AI improves productivity. No final decision has been announced.",
-          "para_ti": "Fewer entry-level openings could change how graduates enter finance. This is a hiring proposal, not a confirmed layoff programme.",
-          "fuente": "24/7 Wall St. / Bloomberg",
-          "url": "https://247wallst.com/investing/2026/12/13/goldman-sachs-may-hire-10-fewer-junior-bankers-its-president-says-ai-agents-will-be-our-robots/"
+          "titular": "US launches initiative to track AI's effects on jobs",
+          "resumen": "The Associated Press reported on December 16 that the US administration launched a workforce monitoring initiative. Its initial analysis points to changing job duties and construction opportunities associated with AI infrastructure.",
+          "para_ti": "Tracking employment over time may help distinguish new opportunities from displacement. Initial findings do not establish AI's long-term net effect on jobs.",
+          "fuente": "Associated Press",
+          "url": "https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458"
         }
       ]
     }
   ],
   "palabra": {
-    "termino": "AI literacy",
-    "definicion": "The practical ability to understand, use and critically evaluate AI tools, including recognising their limitations, checking their outputs and protecting sensitive information."
+    "termino": "Task horizon",
+    "definicion": "A benchmark for the complexity of tasks an AI system can handle, often expressed using the time a human expert would need to perform them at a specified success or progress threshold. It is not necessarily the time the AI operates without interruption."
   }
 }
