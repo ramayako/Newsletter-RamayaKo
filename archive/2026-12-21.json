@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-21",
+  "fecha_texto": "Monday, December 21, 2026",
+  "actualizado": "Dec 21, 2026",
+  "portada": {
+    "titular": "AI-exposed careers face a tougher entry-level job market",
+    "resumen": "Reuters reported on December 19 that university representatives in India's IT sector described recruitment declines of 10% to 50%. Studies in several other countries also point to weaker employment for young people in occupations exposed to AI. Economic conditions may contribute to the slowdown.",
+    "para_ti": "If junior roles disappear, employers may need new ways to train future specialists. The evidence does not establish that AI alone caused the decline.",
+    "fuente": "Reuters",
+    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/"
+  },
+  "secciones": [
+    {
+      "id": "canada",
+      "nombre": "Canada",
+      "items": [
+        {
+          "titular": "Cohere launches enterprise coding agents",
+          "resumen": "On December 17, Toronto-based Cohere introduced North Code, a platform for writing and reviewing software with AI. Companies can set permissions and select approved models. Dedicated infrastructure is available now; on-premises deployment is planned for 2027.",
+          "para_ti": "Central controls may help regulated businesses adopt coding tools without giving agents unrestricted access. Security reviews still require oversight.",
+          "fuente": "Cohere",
+          "url": "https://cohere.com/blog/introducing-north-code"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "nombre": "The World",
+      "items": [
+        {
+          "titular": "South Korea looks to export its domestic AI technology",
+          "resumen": "In a December 18 Reuters interview, South Korea's deputy prime minister described plans to export AI infrastructure, models and applications. He said the country's free AI service averages more than two million daily users.",
+          "para_ti": "Domestic AI platforms could diversify the global market and reduce dependence on a handful of foreign providers. Export ambitions are not completed sales.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-eyes-ai-exports-foreign-interest-grows-deputy-pm-says-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "id": "robotica",
+      "nombre": "Robotics",
+      "items": [
+        {
+          "titular": "Wheeled robot targets heavy industrial transport",
+          "resumen": "In a December 17 release, DEEP Robotics unveiled the Lynx P50, a four-legged robot with wheels. The manufacturer claims it can carry 70 kg and travel up to 30 km with that load. Trade press covered the launch on December 18.",
+          "para_ti": "Moving equipment across difficult terrain could reduce manual lifting and exposure to hazardous sites. The figures are manufacturer claims, not independent field-test results.",
+          "fuente": "DEEP Robotics via Newswire",
+          "url": "https://www.newswire.com/newsroom/en/industrial-and-manufacturing/where-the-road-ends-deep-robotics-new-lynx-p50-robot-dog-carries-on-1554950"
+        }
+      ]
+    },
+    {
+      "id": "empleo",
+      "nombre": "Jobs",
+      "items": [
+        {
+          "titular": "Canadian staffing firm predicts changes to team structures",
+          "resumen": "Tech Talent Canada reported on December 18 that Randstad Canada expects AI to reshape team structures and career paths in 2027, beyond changing individual tasks. The staffing firm anticipates new demand for technical skills.",
+          "para_ti": "Workers may benefit from learning how to supervise AI tools and apply professional judgment. This is a forecast, not a confirmed increase in jobs.",
+          "fuente": "Tech Talent Canada",
+          "url": "https://techtalent.ca/ai-in-2027-a-career-killer-or-job-creator-in-canada/"
+        }
+      ]
+    }
+  ],
+  "palabra": {
+    "termino": "Least privilege",
+    "definicion": "A security principle that gives a person or software agent only the permissions needed for its assigned task, reducing the damage that mistakes or unauthorized actions can cause."
+  }
+}
